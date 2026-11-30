@@ -1,0 +1,11 @@
+name: openrelay-provider
+kind: model-provider
+version: 1.0.0
+description: OpenRelay models through the OpenAI-compatible API at inference.openrelay.inc
+author: OpenRelay
+requires_hermes: ">=0.23.5"
+requires_env:
+  - name: OPENRELAY_API_KEY
+    description: OpenRelay API key (starts with or_)
+    url: https://app.openrelay.inc
+    secret: true
